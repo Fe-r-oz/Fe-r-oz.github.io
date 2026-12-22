@@ -1,6 +1,6 @@
 {
   "profile": "https://scholar.google.com/citations?user=xdGGmiUAAAAJ&hl=en",
-  "citations": 59,
+  "citations": 60,
   "h_index": 3,
   "i10_index": 2,
   "papers": {
@@ -24,16 +24,16 @@
       "cited": 2,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1676740858067055283"
     },
+    "xdGGmiUAAAAJ:UebtZRa9Y70C": {
+      "title": "Quantum Tanner Codes at Moderate Blocklength",
+      "cited": 1,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=256518321560137805"
+    },
     "xdGGmiUAAAAJ:UeHWp8X0CEIC": {
       "title": "QuantumSavory/QuantumClifford. jl: v0. 10.0",
       "cited": 1,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8250246989661074480"
-    },
-    "xdGGmiUAAAAJ:UebtZRa9Y70C": {
-      "title": "Quantum Tanner Codes at Moderate Blocklength",
-      "cited": 0,
-      "cites_url": ""
     }
   },
-  "updated": "2026-12-16"
+  "updated": "2026-12-22"
 }
