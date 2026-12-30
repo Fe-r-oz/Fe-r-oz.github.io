@@ -3,15 +3,11 @@ layout: home
 title: Awards
 permalink: /awards/
 ---
-<div class="wrap page">
-  <h1>Honors and awards</h1>
-  {% assign awards = site.awards | sort: "date" | reverse %}
-  <ul class="exp">
-    {% for award in awards %}
-    <li>
-      <time>{{ award.date | date: "%m/%Y" }}</time>
-      <span>{% if award.award_link and award.award_link != "" %}<a href="{{ award.award_link }}">{{ award.title }}</a>{% else %}{{ award.title }}{% endif %}</span>
-    </li>
-    {% endfor %}
-  </ul>
-</div>
+<p><a href="{{ '/' | relative_url }}">Feroz Ahmed Mian</a></p>
+<h1>Awards</h1>
+{% assign awards = site.awards | sort: "date" | reverse %}
+<ul class="dates">
+{% for award in awards %}
+<li>{{ award.date | date: "%Y" }}: {% if award.award_link and award.award_link != "" %}<a href="{{ award.award_link }}">{{ award.title }}</a>{% else %}{{ award.title }}{% endif %}</li>
+{% endfor %}
+</ul>

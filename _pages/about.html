@@ -11,98 +11,76 @@ redirect_from:
   - /cv/
   - /resume
 ---
-{% assign d = site.data.research %}
-<div class="wrap">
+<img class="photo" src="{{ '/images/FEROZAHMEDMIAN.jpg' | relative_url }}" alt="Feroz Ahmed Mian">
+<h1>Feroz Ahmed Mian</h1>
+<p class="urdu"><span lang="ur" dir="rtl">فیروز احمد میاں</span></p>
 
-<section id="about" class="hero">
-  <div>
-    <p class="eyebrow">University of Massachusetts Amherst</p>
-    <h1>Feroz Ahmed Mian</h1>
-    <p class="urdu" lang="ur" dir="rtl">فیروز احمد میاں</p>
-    <p class="role">Computer Science PhD student · Quantum error correction</p>
-    <div class="bio">
-      <p>I work on <strong>quantum error correction</strong>, focusing on the <strong>algebraic structure of quantum LDPC codes</strong> and how it enables <strong>single-shot decoding</strong> and efficient <strong>fault-tolerant logic</strong>. I'm the lead contributor to the error-correcting codes in <a href="https://github.com/QuantumSavory/QuantumClifford.jl">QuantumClifford.jl</a>, and I work with <a href="https://www.cics.umass.edu/about/directory/stefan-krastanov">Stefan Krastanov</a>.</p>
-      <p>I'm looking for research internships in quantum error correction.</p>
-    </div>
-    <div class="buttons">
-      <a class="btn" href="#papers">Selected papers</a>
-      <a class="btn btn--solid" data-mail="ude.ssamu@naimf" href="#about">Email</a>
-      <a class="btn" href="https://scholar.google.com/citations?user=xdGGmiUAAAAJ&amp;hl=en">Google Scholar</a>
-      <a class="btn" href="https://github.com/Fe-r-oz">GitHub</a>
-    </div>
-  </div>
-  <div class="hero__photo"><img src="{{ '/images/FEROZAHMEDMIAN.jpg' | relative_url }}" alt="Feroz Ahmed Mian"></div>
-</section>
+<p>I work on quantum error correction, mostly on the algebra behind quantum LDPC codes. I am a PhD student in computer science at UMass Amherst, working with <a href="https://www.cics.umass.edu/about/directory/stefan-krastanov">Stefan Krastanov</a>.</p>
 
-<section id="updates" class="split">
-  <h2>Updates</h2>
-  <div class="updates">
-    <ul>
-      {% for n in d.news %}
-      <li><time>{{ n.date }}</time><span>{{ n.text }}</span></li>
-      {% endfor %}
-    </ul>
-  </div>
-</section>
+<p>I am looking for a research internship.</p>
 
-<section id="research">
-  <h2>Research</h2>
-  <p class="lede">I use homological and commutative algebra, group theory and expander graphs to build quantum LDPC codes, and I test them under circuit-level noise with Stim and modern decoders. I'm most interested in codes whose structure makes them both efficient and practical, from asymptotically good lifted product and quantum Tanner codes to high-rate qLDPC codes.</p>
+<p>fmian (at) umass (dot) edu<br>
+<a href="{{ '/files/Feroz_Ahmed_Mian_CV.pdf' | relative_url }}">CV</a>,
+<a href="https://scholar.google.com/citations?user=xdGGmiUAAAAJ&amp;hl=en">Google Scholar</a> ({{ site.data.scholar.citations }} citations),
+<a href="https://github.com/Fe-r-oz">GitHub</a>,
+<a href="{{ '/awards/' | relative_url }}">awards</a></p>
 
-  <h3 class="sub" id="papers">Selected papers</h3>
-  <div class="cards">
-    {% for p in d.publications %}
-    {% assign sp = site.data.scholar.papers[p.scholar] %}
-    <article class="card">
-      {% if p.image %}
-      <div class="card__fig">
-        <picture>
-          {% if p.image_dark %}<source srcset="{{ p.image_dark | relative_url }}" media="(prefers-color-scheme: dark)">{% endif %}
-          <img src="{{ p.image | relative_url }}" alt="{{ p.image_alt }}">
-        </picture>
-      </div>
-      {% endif %}
-      <p class="card__meta">{{ p.venue }} · {{ p.year }}{% if p.note == "under revision" %} · under revision{% endif %}{% if sp and sp.cited > 0 %} · <a href="{{ sp.cites_url }}">cited by {{ sp.cited }}</a>{% endif %}</p>
-      <h3>{{ p.title }}</h3>
-      <p class="card__authors">{{ p.authors }}</p>
-      <p class="card__sum">{{ p.summary }}</p>
-      {% if p.presented %}<p class="card__note">{{ p.presented }}</p>{% endif %}
-      <div class="card__links">
-        {% for l in p.links %}{% unless l.label == "paper" %}<a class="btn" href="{{ l.url }}">{{ l.label }}</a>{% endunless %}{% endfor %}
-      </div>
-    </article>
-    {% endfor %}
-  </div>
-  {% for e in d.earlier %}
-  <p class="earlier">Before quantum computing: <a href="{{ e.url }}">{{ e.title }}</a>, {{ e.venue }}.</p>
-  {% endfor %}
-</section>
+<h2>Papers</h2>
 
-<section id="software">
-  <h2>Software</h2>
-  <div class="sw">
-    {% for s in d.software %}
-    <div class="card">
-      <h3><a href="{{ s.url }}">{{ s.name }}</a></h3>
-      <p>{{ s.text }}</p>
-    </div>
-    {% endfor %}
-  </div>
-  <h3 class="sub">Selected contributions</h3>
-  <ul class="prs">
-    {% for h in d.highlights %}
-    <li><a href="{{ h.url }}">{{ h.title }}</a> <span>{{ h.repo }} #{{ h.pr }}</span></li>
-    {% endfor %}
-  </ul>
-</section>
-
-<section id="experience" class="split">
-  <h2>Experience</h2>
-  <ul class="exp">
-    {% for x in d.experience %}
-    <li><time>{{ x.when }}</time><span><strong>{{ x.where }}</strong>{{ x.role }}</span></li>
-    {% endfor %}
-  </ul>
-</section>
-
+<div class="paper">
+<a href="https://arxiv.org/abs/2601.18879">Multivariate Multicycle Codes for Complete Single-Shot Decoding</a><br>
+Feroz Ahmed Mian, Owen Gwilliam, Stefan Krastanov. 2026.<br>
+<a href="https://github.com/QuantumSavory/Multivariate-Multicycle-Codes-For-Complete-Single-Shot-Decoding">code</a>,
+<a href="https://doi.org/10.5281/zenodo.18396531">data</a>,
+<a href="https://qec-conference.org/2026/schedule/#tuesday-session">QEC poster</a>,
+<a href="https://pretalx.com/juliacon-2026/talk/F3RNYU/">JuliaCon talk</a>
+<table>
+<tr><th>code</th><th>orders of <i>w</i>, <i>x</i>, <i>y</i>, <i>z</i></th><th>polynomials</th></tr>
+<tr><td>[[144,12,12]]</td><td>3, 2, 2, 2</td><td><span class="code"><i>w</i><sup>2</sup><i>x</i><i>y</i>+<i>w</i>+<i>x</i><i>y</i><i>z</i></span>, <span class="code"><i>w</i><sup>2</sup><i>x</i>+<i>w</i><i>x</i><i>y</i>+<i>z</i></span>, <span class="code"><i>w</i><sup>2</sup><i>x</i><i>z</i>+<i>w</i><i>x</i>+<i>x</i><i>y</i><i>z</i></span>, <span class="code"><i>w</i><sup>2</sup><i>y</i><i>z</i>+<i>w</i><i>x</i><i>y</i>+<i>x</i><i>y</i><i>z</i></span></td></tr>
+<tr><td>[[486,24,12]]</td><td>3, 3, 3, 3</td><td><span class="code">1+<i>w</i><i>x</i>+<i>x</i><sup>2</sup><i>y</i></span>, <span class="code">1+<i>x</i><i>y</i>+<i>y</i><sup>2</sup><i>z</i></span>, <span class="code">1+<i>y</i><i>z</i>+<i>w</i><i>z</i><sup>2</sup></span>, <span class="code">1+<i>w</i><i>z</i>+<i>w</i><sup>2</sup><i>x</i></span></td></tr>
+<tr><td>[[486,66,9]]</td><td>3, 3, 3, 3</td><td><span class="code">(1+<i>x</i>)(1+<i>y</i><i>z</i>)</span>, <span class="code">(1+<i>y</i>)(1+<i>z</i><i>w</i>)</span>, <span class="code">(1+<i>z</i>)(1+<i>w</i><i>x</i>)</span>, <span class="code">(1+<i>w</i>)(1+<i>x</i><i>y</i>)</span></td></tr>
+<tr><td>[[648,60,9]]</td><td>3, 3, 3, 4</td><td><span class="code">(1+<i>x</i>)(1+<i>y</i><i>z</i>)</span>, <span class="code">(1+<i>y</i>)(1+<i>z</i><i>w</i>)</span>, <span class="code">(1+<i>z</i>)(1+<i>w</i><i>x</i>)</span>, <span class="code">(1+<i>w</i>)(1+<i>x</i><i>y</i>)</span></td></tr>
+</table>
+<img class="fig" src="{{ '/images/research/mm-subfamilies.png' | relative_url }}" alt="Diagram of the code families contained in multivariate multicycle codes">
 </div>
+
+<div class="paper">
+<a href="https://arxiv.org/abs/2608.12509">Quantum Tanner Codes at Moderate Blocklength</a><br>
+Feroz Ahmed Mian, Vaishnavi L. Addala, Arman Meraj, Adhiraj Chadha, Stefan Krastanov. 2026.<br>
+<a href="https://github.com/QuantumSavory/QuantumExpanders.jl">code</a>
+<table>
+<tr><th>code</th><th>group</th><th>local codes</th><th>check weight</th></tr>
+<tr><td>[[480,8,(≤21,≤21)]]</td><td><span class="code"><i>D</i><sub>10</sub></span></td><td>[8,4,4], [6,3,3]</td><td>12</td></tr>
+<tr><td>[[504,4,(≤36,≤27)]]</td><td><span class="code"><i>C</i><sub>3</sub> × <i>C</i><sub>3</sub></span></td><td>[8,4,4], [7,3,4]</td><td>16</td></tr>
+<tr><td>[[672,4,(≤48,≤28)]]</td><td><span class="code"><i>C</i><sub>3</sub> ⋉ <i>C</i><sub>4</sub></span></td><td>[8,4,4], [7,3,4]</td><td>16</td></tr>
+<tr><td>[[720,6,(≤30,≤30)]]</td><td><span class="code"><i>C</i><sub>5</sub> ⋉ <i>C</i><sub>4</sub></span></td><td>[6,3,3], [6,3,3]</td><td>9</td></tr>
+<tr><td>[[864,8,(≤39,≤31)]]</td><td><span class="code"><i>C</i><sub>3</sub> × <i>S</i><sub>3</sub></span></td><td>[8,4,4], [6,3,3]</td><td>12</td></tr>
+</table>
+</div>
+
+<div class="paper">
+<a href="https://doi.org/10.1103/l5y5-v3k7">Optimizing Compilation of Error Correction Codes for 2×n Quantum Dot Arrays and Its NP Hardness</a><br>
+Anthony Micciche, Feroz Ahmed Mian, Anasua Chatterjee, Andrew McGregor, Stefan Krastanov. Physical Review Research, 2026.<br>
+<a href="https://arxiv.org/abs/2501.09061">arXiv</a>
+</div>
+
+<div class="paper">
+<a href="https://ieeexplore.ieee.org/document/10399904">SoC-Based Implementation of 1D Convolutional Neural Network for 3-Channel ECG Arrhythmia Classification via HLS4ML</a><br>
+Feroz Ahmed Mian, Saima Zafar. IEEE Embedded Systems Letters, 2024.
+</div>
+
+<h2>Code</h2>
+
+<p>I am the lead contributor to the error-correcting codes in <a href="https://github.com/QuantumSavory/QuantumClifford.jl">QuantumClifford.jl</a>. The quantum Tanner codes are in <a href="https://github.com/QuantumSavory/QuantumExpanders.jl">QuantumExpanders.jl</a>. I also contributed to Braket.jl, BraketSimulator.jl and Piccolo.jl during <a href="https://unitaryhack.dev/leaderboard/">unitaryHack 2024</a>.</p>
+
+<p>Some pull requests I am proud of:</p>
+<ul>
+<li><a href="https://github.com/QuantumSavory/QuantumClifford.jl/pull/511">lifted product codes for non-abelian groups</a></li>
+<li><a href="https://github.com/oscar-system/Oscar.jl/pull/5075">homology over GF(2) in Oscar</a></li>
+<li><a href="https://github.com/QuantumSavory/QuantumClifford.jl/pull/534">surface and toric codes in any dimension</a></li>
+<li><a href="https://github.com/QuantumSavory/QuantumClifford.jl/pull/564">homological and double homological product codes</a> (<a href="https://errorcorrectionzoo.org/c/double_homological_product">Zoo entry</a>)</li>
+<li><a href="https://github.com/QuantumSavory/QuantumClifford.jl/pull/476">a bespoke Tillich–Zémor code</a> (<a href="https://errorcorrectionzoo.org/c/tillichzemor">Zoo entry</a>)</li>
+<li><a href="https://github.com/QuantumSavory/QuantumClifford.jl/pull/439">exact minimum distance by mixed-integer programming</a></li>
+<li><a href="https://github.com/QuantumSavory/QuantumClifford.jl/pull/427">Pauli measurements on non-Clifford states</a></li>
+<li><a href="https://github.com/QuantumSavory/QuantumClifford.jl/pull/606">multivariate multicycle codes</a></li>
+</ul>
