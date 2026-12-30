@@ -9,7 +9,7 @@ body {
 a { color: #0b6e67; }
 h1 { font-size: 28px; margin: 0; }
 h2 { font-size: 20px; margin: 36px 0 12px; }
-.photo { float: right; width: 150px; margin: 0 0 16px 28px; }
+.photo { float: right; width: 150px; height: 150px; margin: 0 0 16px 28px; border-radius: 50%; border: 1px solid #ccc; object-fit: cover; }
 .urdu { font-family: "Noto Nastaliq Urdu", "Urdu Typesetting", serif; line-height: 2.2; margin: 0 0 12px; }
 .paper { margin: 0 0 18px; }
 .fig { display: block; width: 300px; max-width: 100%; margin: 10px 0 0; }
@@ -17,7 +17,7 @@ h2 { font-size: 20px; margin: 36px 0 12px; }
 .dates li { margin-bottom: 8px; }
 
 @media (max-width: 480px) {
-  .photo { width: 105px; margin-left: 16px; }
+  .photo { width: 105px; height: 105px; margin-left: 16px; }
 }
 .code, td:first-child { white-space: nowrap; }
 sup, sub { line-height: 0; font-size: 0.75em; }
